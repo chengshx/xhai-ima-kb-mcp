@@ -1,0 +1,42 @@
+{
+  "name": "xhai-ima-kb-mcp",
+  "version": "0.1.1",
+  "description": "Tencent IMA knowledge base MCP server (read, write, upload). Created by 程少 (xhai).",
+  "type": "module",
+  "bin": {
+    "xhai-ima-kb-mcp": "bin/xhai-ima-kb-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "scripts",
+    "README.md",
+    "SKILL.md",
+    "LICENSE",
+    "config.example.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "selftest": "node scripts/selftest.mjs",
+    "check": "node bin/xhai-ima-kb-mcp.mjs --check"
+  },
+  "keywords": [
+    "mcp",
+    "ima",
+    "tencent-ima",
+    "knowledge-base",
+    "xhai"
+  ],
+  "author": "程少 (xhai)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengshx/xhai-ima-kb-mcp.git"
+  },
+  "homepage": "https://github.com/chengshx/xhai-ima-kb-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/chengshx/xhai-ima-kb-mcp/issues"
+  }
+}

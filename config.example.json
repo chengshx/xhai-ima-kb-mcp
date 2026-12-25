@@ -1,0 +1,6 @@
+{
+  "client_id": "在 https://ima.qq.com/agent-interface 获取",
+  "api_key": "在 https://ima.qq.com/agent-interface 获取",
+  "enable_write": false,
+  "base_url": "https://ima.qq.com"
+}
